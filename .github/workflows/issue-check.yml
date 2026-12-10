@@ -6,7 +6,7 @@ on:
 
 jobs:
   issueCheck:
-    runs-on: ubicloud-standard-2
+    runs-on: ubuntu-latest
     steps:
 
       - if: startsWith(github.event.issue.body , '**Describe the bug**') == false
